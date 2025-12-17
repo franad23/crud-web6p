@@ -1,0 +1,10 @@
+nombre STRING
+apellido STRING
+dni NUMBER
+Fecha nacimiento STRING
+borrado BOOLEAN
+Crear un nuevo compoente que se llame formUser.jsx
+y crear os inputs correspondientes usandos floating labels de 
+boostrap, tener en cuenta la etqiueta FORM y el tipo
+de input
+TYPE NAME y MENSAJE A USER
